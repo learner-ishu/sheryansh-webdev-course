@@ -1,0 +1,124 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  color: #000;
+  background-color: #f4f4f4;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Utility Class */
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Header or head */
+
+.head {
+  width: 100%;
+  background-color: #1b2433;
+  color: #fff;
+  padding: 4rem;
+  text-align: center;
+  flex-direction: column;
+}
+
+.heading-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.heading-details {
+  font-size: 1.2rem;
+  font-weight: 400;
+  font-style: italic;
+  opacity: 0.8;
+}
+
+/* Main Section */
+main {
+  width: 85%;
+  max-width: 1024;
+  margin-inline: auto;
+  flex-direction: column;
+  padding: 0 4rem;
+}
+.about-title {
+  margin-top: 4rem;
+  text-transform: uppercase;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #000;
+  text-align: center;
+  margin-bottom: 0.8rem;
+}
+.about-para {
+  font-size: 1.2rem;
+  opacity: 0.7;
+  font-weight: 400;
+  text-align: center;
+  max-width: 90%;
+  margin-bottom: 4rem;
+}
+
+section {
+  background-color: red;
+  width: 100%;
+  flex-direction: column;
+  gap: 0.8rem;
+  padding: 4rem 6rem;
+  margin-bottom: 3rem;
+  border-radius: 1rem;
+}
+.section-heading {
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.section-bollet {
+  padding: 1rem;
+  width: 100%;
+}
+
+.section-bollet li {
+  font-size: 1.2rem;
+  text-align: center;
+  text-decoration: none;
+  list-style: none;
+  margin-bottom: 1rem;
+  background-color: orangered;
+  padding: 1rem 0.5rem;
+  border-radius: 0.5rem;
+  background-color: #f5f6f6;
+}
+
+footer {
+    width: 100%;
+    background-color: #1b2433;
+    color: #f4f4f4;
+    padding: 2rem 0;
+    text-align: center;
+    font-size: 1rem;
+}
+.light-blue {
+    background-color: hsl(203, 100%, 87%);
+}
+.light-gray {
+    background-color: #e0e0e0;
+}
+.light-red {
+    background-color: #ffa4a4;
+}
